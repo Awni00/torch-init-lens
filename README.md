@@ -1,4 +1,4 @@
-# Layer Analysis (torch-init-lens)
+![Torch Init Lens Logo](docs/assets/icons/torch-init-lens-logo.png)
 
 A self-contained toolkit for analyzing PyTorch module initialization properties, including parameter norms, gradients, spectral properties, and numerical stability. The package is architecture-agnostic: you can point it at any `torch.nn.Module` (or custom module on your PYTHONPATH) using a simple `module.path@ClassName` identifier.
 
